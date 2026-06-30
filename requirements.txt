@@ -1,0 +1,6 @@
+customtkinter
+torch
+tensorflow
+transformers
+pandas
+numpy

@@ -2,7 +2,7 @@
 
 Bu proje, Doğal Dil İşleme (NLP) ve ses sinyali işleme teknolojilerini harmanlayarak, kullanıcıların duygusal bağlamlarına ve müzikal tercihlerine göre kişiselleştirilmiş şarkı önerileri sunan yapay zeka tabanlı bir hibrit öneri motorudur. 
 
-Kocaeli Üniversitesi Bilgisayar Mühendisliği bitirme projesi kapsamında **Mehmet Hüseyin Alptekin**, **Mustafa Peker** ve **Canberk Düşmez** tarafından geliştirilmiştir.
+Kocaeli Üniversitesi Bilgisayar Mühendisliği bitirme projesi kapsamında **Mehmet Hüseyin Alptekin** tarafından geliştirilmiştir.
 
 ## 🚀 Mimariler ve Teknolojiler
 Sistem, metinsel ve işitsel verileri eşzamanlı olarak analiz eden iki ana derin öğrenme mimarisinden oluşmaktadır:
